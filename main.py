@@ -1,8 +1,8 @@
-from game import run_cli_game
+from game import run_cmd_line_interface_game
 
 
 def main() -> None:
-    run_cli_game()
+    run_cmd_line_interface_game()
 
 
 if __name__ == "__main__":
